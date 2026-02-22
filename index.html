@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramazan Rehberi 2026 - Kusursuzluk v3.2</title>
+    <link rel="stylesheet" href="style.css?v=3.2">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Playfair+Display:wght@700;900&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="stars-container">
+        <canvas id="stars-canvas"></canvas>
+    </div>
+    <div class="moon"></div>
+
+    <header>
+        <div class="container fade-in">
+            <h1><i class="fas fa-mosque"></i> Ramazan Rehberi</h1>
+            <p>Maneviyat Kapısı v3.2</p>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="#vakitler">Vakitler</a></li>
+                    <li><a href="#ilahi">İlahi</a></li>
+                    <li><a href="#zikir">Zikirmatik</a></li>
+                    <li><a href="#esma">Esma</a></li>
+                    <li><a href="#asistan">Asistan</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="main-grid">
+            <!-- Countdown Section (DUAL TIMER v13.0) -->
+            <section id="vakitler" class="card fade-in">
+                <h2><i class="fas fa-clock"></i> Zaman & İbadet</h2>
+
+                <!-- City Selection -->
+                <div class="city-selector" style="margin-bottom: 2rem;">
+                    <label style="font-size: 0.8rem; color: var(--gold); display: block; margin-bottom: 0.5rem;">Şehir
+                        Seçin</label>
+                    <select id="city-select"
+                        style="width: 100%; background: rgba(0,0,0,0.3); border: 1px solid var(--glass-border); color: white; padding: 0.5rem; border-radius: 8px; outline: none;">
+                        <option value="Adana">Adana</option>
+                        <option value="Adiyaman">Adıyaman</option>
+                        <option value="Afyonkarahisar">Afyonkarahisar</option>
+                        <option value="Agri">Ağrı</option>
+                        <option value="Amasya">Amasya</option>
+                        <option value="Ankara">Ankara</option>
+                        <option value="Antalya">Antalya</option>
+                        <option value="Artvin">Artvin</option>
+                        <option value="Aydin">Aydın</option>
+                        <option value="Balikesir">Balıkesir</option>
+                        <option value="Bilecik">Bilecik</option>
+                        <option value="Bingol">Bingöl</option>
+                        <option value="Bitlis">Bitlis</option>
+                        <option value="Bolu">Bolu</option>
+                        <option value="Burdur">Burdur</option>
+                        <option value="Bursa">Bursa</option>
+                        <option value="Canakkale">Çanakkale</option>
+                        <option value="Cankiri">Çankırı</option>
+                        <option value="Corum">Çorum</option>
+                        <option value="Denizli">Denizli</option>
+                        <option value="Diyarbakir">Diyarbakır</option>
+                        <option value="Edirne">Edirne</option>
+                        <option value="Elazig">Elazığ</option>
+                        <option value="Erzincan">Erzincan</option>
+                        <option value="Erzurum">Erzurum</option>
+                        <option value="Eskisehir">Eskişehir</option>
+                        <option value="Gaziantep">Gaziantep</option>
+                        <option value="Giresun">Giresun</option>
+                        <option value="Gumushane">Gümüşhane</option>
+                        <option value="Hakkari">Hakkari</option>
+                        <option value="Hatay">Hatay</option>
+                        <option value="Isparta">Isparta</option>
+                        <option value="Mersin">İçel (Mersin)</option>
+                        <option value="Istanbul">İstanbul</option>
+                        <option value="Izmir">İzmir</option>
+                        <option value="Kars">Kars</option>
+                        <option value="Kastamonu">Kastamonu</option>
+                        <option value="Kayseri">Kayseri</option>
+                        <option value="Kirklareli">Kırklareli</option>
+                        <option value="Kirsehir">Kırşehir</option>
+                        <option value="Kocaeli">Kocaeli</option>
+                        <option value="Konya">Konya</option>
+                        <option value="Kutahya">Kütahya</option>
+                        <option value="Malatya">Malatya</option>
+                        <option value="Manisa">Manisa</option>
+                        <option value="Kahramanmaras">Kahramanmaraş</option>
+                        <option value="Mardin">Mardin</option>
+                        <option value="Mugla">Muğla</option>
+                        <option value="Mus">Muş</option>
+                        <option value="Nevsehir">Nevşehir</option>
+                        <option value="Nigde">Niğde</option>
+                        <option value="Ordu">Ordu</option>
+                        <option value="Rize">Rize</option>
+                        <option value="Sakarya">Sakarya</option>
+                        <option value="Samsun">Samsun</option>
+                        <option value="Siirt">Siirt</option>
+                        <option value="Sinop">Sinop</option>
+                        <option value="Sivas">Sivas</option>
+                        <option value="Tekirdag">Tekirdağ</option>
+                        <option value="Tokat">Tokat</option>
+                        <option value="Trabzon">Trabzon</option>
+                        <option value="Tunceli">Tunceli</option>
+                        <option value="Sanliurfa">Şanlıurfa</option>
+                        <option value="Usak">Uşak</option>
+                        <option value="Van">Van</option>
+                        <option value="Yozgat">Yozgat</option>
+                        <option value="Zonguldak">Zonguldak</option>
+                        <option value="Aksaray">Aksaray</option>
+                        <option value="Bayburt">Bayburt</option>
+                        <option value="Karaman">Karaman</option>
+                        <option value="Kirikkale">Kırıkkale</option>
+                        <option value="Batman">Batman</option>
+                        <option value="Sirnak">Şırnak</option>
+                        <option value="Bartin">Bartın</option>
+                        <option value="Ardahan">Ardahan</option>
+                        <option value="Igdir">Iğdır</option>
+                        <option value="Yalova">Yalova</option>
+                        <option value="Karabuk">Karabük</option>
+                        <option value="Kilis">Kilis</option>
+                        <option value="Osmaniye">Osmaniye</option>
+                        <option value="Duzce">Düzce</option>
+                    </select>
+                </div>
+
+                <!-- Sahur Timer -->
+                <div class="dual-timer" style="margin-bottom: 2rem;">
+                    <h3
+                        style="color: var(--gold-bright); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.5rem;">
+                        Sahura Kalan</h3>
+                    <div class="timer-mini" style="display: flex; gap: 0.5rem;">
+                        <span id="s-hours" style="font-size: 1.5rem; font-weight: 800; color: white;">00</span>:
+                        <span id="s-minutes" style="font-size: 1.5rem; font-weight: 800; color: white;">00</span>:
+                        <span id="s-seconds" style="font-size: 1.5rem; font-weight: 800; color: white;">00</span>
+                    </div>
+                </div>
+
+                <!-- Iftar Timer -->
+                <div class="dual-timer" style="margin-bottom: 2rem;">
+                    <h3
+                        style="color: var(--gold-bright); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.5rem;">
+                        İftara Kalan</h3>
+                    <div class="timer-mini" style="display: flex; gap: 0.5rem;">
+                        <span id="i-hours"
+                            style="font-size: 2.2rem; font-weight: 900; color: var(--gold-bright);">00</span>:
+                        <span id="i-minutes"
+                            style="font-size: 2.2rem; font-weight: 900; color: var(--gold-bright);">00</span>:
+                        <span id="i-seconds"
+                            style="font-size: 2.2rem; font-weight: 900; color: var(--gold-bright);">00</span>
+                    </div>
+                </div>
+
+                <div id="journal-mini"
+                    style="margin-top: 1rem; border-top: 1px solid var(--glass-border); padding-top: 1.5rem;">
+                    <h3 style="font-size: 1rem; margin-bottom: 1.2rem; color: var(--gold);">Bugünkü Hedeflerim</h3>
+                    <div class="task-item" data-task="oruc"><span>Niyetli Oruç</span>
+                        <div class="check"></div>
+                    </div>
+                    <div class="task-item" data-task="farz"><span>Beş Vakit Namaz</span>
+                        <div class="check"></div>
+                    </div>
+                    <div class="task-item" data-task="teravih"><span>Teravih Namazı</span>
+                        <div class="check"></div>
+                    </div>
+                    <div class="task-item" data-task="quran"><span>Kuran Okumak/Cüz</span>
+                        <div class="check"></div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Ilahi Player (PREMIUM v15.0) -->
+            <section id="ilahi" class="card fade-in">
+                <h2><i class="fas fa-music"></i> Gönül Nağmeleri</h2>
+                <div class="ilahi-list">
+                    <div class="ilahi-item" onclick="playVideo('Burhan Çaçan Sordum Sarı Çiçeğe ilahi')">
+                        <div class="info">
+                            <h4>Sordum Sarı Çiçeğe</h4>
+                            <p>Burhan Çaçan</p>
+                        </div>
+                        <div class="ilahi-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <div class="ilahi-item" onclick="playVideo('Abdurrahman Önül Hoşgeldin Ramazan ilahi')">
+                        <div class="info">
+                            <h4>Hoş Geldin Ramazan</h4>
+                            <p>Abdurrahman Önül</p>
+                        </div>
+                        <div class="ilahi-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <div class="ilahi-item" onclick="playVideo('mEakmhmDEuY')">
+                        <div class="info">
+                            <h4>571'de Bir Güneş Doğdu</h4>
+                            <p>Grup 571 (Resmi Klip)</p>
+                        </div>
+                        <div class="ilahi-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <div class="ilahi-item" onclick="playVideo('Kabede Hacılar Olsun ilahi')">
+                        <div class="info">
+                            <h4>Kabede Hacılar Olsun</h4>
+                            <p>İlahi</p>
+                        </div>
+                        <div class="ilahi-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Günün Duası & Hadisi -->
+            <div id="spiritual-row"
+                style="grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                <section id="dua" class="card fade-in"
+                    style="background: linear-gradient(135deg, rgba(8, 51, 68, 0.4), rgba(4, 47, 46, 0.5)); border: 1px solid var(--gold-bright);">
+                    <h2><i class="fas fa-hand-holding-heart"></i> Günün Duası</h2>
+                    <div style="text-align: center; padding: 1rem;">
+                        <p id="dua-arabic"
+                            style="font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--gold-bright); margin-bottom: 1rem;">
+                            رَبَّنَا آتِنَا فِي الدُّنHِيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً</p>
+                        <p id="dua-turkish" style="font-size: 1rem; line-height: 1.6; color: white;">"Rabbimiz! Bize
+                            dünyada iyilik ver, ahirette de iyilik ver ve bizi ateş azabından koru."</p>
+                        <button id="next-dua-btn" class="btn-primary"
+                            style="margin-top: 1.5rem; width: 100%; font-size: 0.8rem;">
+                            <i class="fas fa-moon"></i> BAŞKA BİR DUA
+                        </button>
+                    </div>
+                </section>
+
+                <section id="hadis" class="card fade-in"
+                    style="background: linear-gradient(135deg, rgba(46, 16, 101, 0.4), rgba(30, 10, 60, 0.5)); border: 1px solid var(--gold-bright);">
+                    <h2><i class="fas fa-book-open"></i> Hadis-i Şerif</h2>
+                    <div style="text-align: center; padding: 1rem;">
+                        <p id="hadis-text" style="font-size: 1.1rem; line-height: 1.6; color: white; min-height: 80px;">
+                            "Oruç tutun ki sıhhat bulasınız."</p>
+                        <p id="hadis-source" style="font-size: 0.8rem; color: var(--gold); margin-top: 1rem;">Hadis-i
+                            Şerif</p>
+                        <button id="next-hadis-btn" class="btn-primary"
+                            style="margin-top: 1.5rem; width: 100%; font-size: 0.8rem;">
+                            <i class="fas fa-scroll"></i> YENİ HADİS OKU
+                        </button>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Zikirmatik (RETORED BIG ORB) -->
+            <section id="zikir" class="card fade-in">
+                <h2><i class="fas fa-dharmachakra"></i> Mücevher Zikirmatik</h2>
+                <div class="dhikr-center">
+                    <div id="tasbih-display" class="dhikr-display">0</div>
+                    <div id="count-btn" class="dhikr-orb">ZİKİR ÇEK</div>
+                    <button id="reset-btn"
+                        style="background: none; border: none; color: #ff4757; cursor: pointer; margin-top: 2rem; font-size: 0.9rem; font-weight: 700; letter-spacing: 1px;">SAYACI
+                        SIFIRLA</button>
+                </div>
+            </section>
+
+            <!-- Esmaül Hüsna (99 Names) -->
+            <section id="esma" class="card fade-in">
+                <h2><i class="fas fa-gem"></i> Esmaül Hüsna</h2>
+                <div class="esma-mini-display" style="text-align: center; padding: 1rem;">
+                    <h3 id="esma-arabic"
+                        style="font-size: 2.3rem; color: var(--gold-bright); margin-bottom: 0.5rem; font-family: 'Playfair Display', serif;">
+                        الرَّحْمَنُ</h3>
+                    <h4 id="esma-turkish" style="font-size: 1.4rem; color: #fff; margin-bottom: 0.5rem;">er-Rahmân</h4>
+                    <p id="esma-meaning" style="font-size: 0.9rem; color: var(--text-muted); min-height: 50px;"></p>
+                    <div id="esma-ebced-box"
+                        style="margin-top: 1rem; padding: 0.4rem 1rem; background: rgba(212, 175, 55, 0.1); border-radius: 12px; display: inline-block; color: var(--gold-bright); font-size: 0.85rem; font-weight: 700;">
+                        Zikir Sayısı: <span id="esma-count">0</span>
+                    </div>
+                    <div style="margin-top: 1rem;">
+                        <button id="next-esma-btn" class="btn-secondary"
+                            style="font-size: 0.8rem; text-decoration: underline;">BAŞKA İSİM GETİR</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Mani & Menu Row -->
+            <section id="mani" class="card fade-in">
+                <h2><i class="fas fa-drum"></i> Ramazan Manisi</h2>
+                <div style="text-align: center;">
+                    <p id="mani-text"
+                        style="font-family: 'Playfair Display', serif; font-size: 1.2rem; color: var(--gold-bright);">
+                    </p>
+                    <button id="next-mani-btn" class="btn-secondary" style="margin-top: 1rem;">Yeni Mani Oku</button>
+                </div>
+            </section>
+
+            <section id="menu" class="card fade-in">
+                <h2><i class="fas fa-utensils"></i> İftar Menüsü</h2>
+                <div style="text-align: center;">
+                    <h3 id="menu-title" style="color: var(--gold-bright);">Ezogelin Çorbası</h3>
+                    <p id="menu-detail" style="font-size: 0.9rem; color: var(--text-muted);">Hünkar Beğendi...</p>
+                    <button id="new-menu-btn" class="btn-secondary" style="margin-top: 1rem;">Başka Öneri Gör</button>
+                </div>
+            </section>
+
+            <!-- AI Assistant -->
+            <section id="asistan" class="card fade-in" style="grid-column: 1 / -1;">
+                <h2><i class="fas fa-sparkles"></i> Bilge Ramazan Asistanı</h2>
+                <div class="chat-container">
+                    <div id="chat-window">
+                        <div class="message system">Selamun Aleyküm! Sorularınızı bekliyorum.</div>
+                    </div>
+                    <div class="chat-input-area">
+                        <input type="text" id="chat-input" placeholder="Oruç, abdest, dualar..." autocomplete="off">
+                        <button id="send-btn"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer style="margin: 4rem 0 2rem; text-align: center; color: var(--text-muted); font-size: 0.8rem;">
+        <p>&copy; 2026 Ramazan Rehberi | Redaksiyon v3.2</p>
+    </footer>
+
+    <script src="script.js?v=3.2"></script>
+    <!-- Video Modal -->
+    <div id="video-modal" class="modal"
+        style="display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); align-items: center; justify-content: center; backdrop-filter: blur(5px);">
+        <div
+            style="position: relative; width: 90%; max-width: 800px; aspect-ratio: 16/9; background: black; border: 2px solid var(--gold); border-radius: 12px; overflow: hidden;">
+            <span id="close-modal"
+                style="position: absolute; top: 10px; right: 20px; color: white; font-size: 2rem; cursor: pointer; z-index: 1001;">&times;</span>
+            <iframe id="video-frame" width="100%" height="100%" frameborder="0" allow="autoplay; encrypted-media"
+                allowfullscreen></iframe>
+        </div>
+    </div>
+</body>
+
+</html>
